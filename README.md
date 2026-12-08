@@ -13,6 +13,9 @@ This project simulates real-world Tier 1 / Tier 2 IT Support and Junior System A
 - **Hardware & User Support:** Shared network printer troubleshooting, new-hire workstation setup, and root-cause ticket documentation.
 
 ---
+## 📸 Terminal Output Screenshots
+### Windows PowerShell Execution (`net_check.ps1`, `health_check.ps1`, `daily_backup.ps1`)
+![Windows PowerShell Toolkit Output](assets/windows_scripts_demo.png)
 
 ## 📂 Repository Structure
 
